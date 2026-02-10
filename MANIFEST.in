@@ -1,0 +1,3 @@
+include README.md
+include src/main/python/zendesk_search.py
+include src/main/python/properties/*.json
